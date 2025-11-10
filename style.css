@@ -1,0 +1,98 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    background-color: #fff4ec;
+    color: #5a2e00;
+  }
+  
+  header {
+    background-color: #ff7f2a;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+  }
+  
+  header .logo {
+    font-weight: bold;
+    font-size: 22px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+  }
+  
+  main {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  
+  .map-section {
+    width: 65%;
+  }
+  
+  #map {
+    height: 400px;
+    border-radius: 10px;
+    margin-top: 10px;
+  }
+  
+  .info-section {
+    width: 30%;
+    background-color: #ffe1c4;
+    border-radius: 10px;
+    padding: 15px;
+  }
+  
+  .clock {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .line {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+  }
+  
+  button {
+    border: none;
+    border-radius: 6px;
+    padding: 5px 10px;
+    cursor: pointer;
+  }
+  
+  .passed {
+    background-color: #00c851;
+    color: white;
+  }
+  
+  .not-passed {
+    background-color: #ff4444;
+    color: white;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #ff7f2a;
+    color: white;
+    margin-top: 20px;
+  }
+  

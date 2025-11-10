@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscreen</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"/>
+</head>
+<body>
+  <header>
+    <div class="logo">🚌 Buscreen</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="linhas.html">Linhas</a>
+      <a href="#">Sobre nós</a>
+      <a href="#">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="map-section">
+      <h2>Ponto Selecionado: <span>Rua Arnaldo Silveira de Souza</span></h2>
+      <div id="map"></div>
+    </section>
+
+    <aside class="info-section">
+      <div class="clock" id="clock"></div>
+      <div class="lines">
+        <h3>Linhas</h3>
+        <div class="line">
+          <span>São José / Florianópolis</span>
+          <div class="status">
+            <button class="passed">Já passou</button>
+            <button class="not-passed">Não passou</button>
+          </div>
+        </div>
+        <div class="line">
+          <span>São José / Florianópolis</span>
+          <div class="status">
+            <button class="passed">Já passou</button>
+            <button class="not-passed">Não passou</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    © 2025 Buscreen. Todos os direitos reservados.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

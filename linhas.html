@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscreen - Linhas</title>
+  <link rel="stylesheet" href="style-linhas.css" />
+  <script src="https://unpkg.com/leaflet@1.9.3/dist/leaflet.js"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.3/dist/leaflet.css"/>
+</head>
+<body>
+  <header>
+    <div class="logo">🚌 Buscreen</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="#">Linhas</a>
+      <a href="#">Sobre nós</a>
+      <a href="#">Feedback</a>
+    </nav>
+  </header>
+
+  <main>
+    <aside class="sidebar">
+      <h2>Linhas</h2>
+      <input type="text" id="search" placeholder="🔍 Pesquise por uma linha" />
+      <div class="linha-card" onclick="mostrarTrajeto('Linha Noturna')">
+        <div class="icone">🚌</div>
+        <div class="info">
+          <h3>Linha Noturna</h3>
+          <p>1025</p>
+        </div>
+      </div>
+      <div class="linha-card" onclick="mostrarTrajeto('São José / Florianópolis')">
+        <div class="icone">🚌</div>
+        <div class="info">
+          <h3>São José / Florianópolis</h3>
+          <p>1021</p>
+        </div>
+      </div>
+      <div class="linha-card" onclick="mostrarTrajeto('Cidade Universitária')">
+        <div class="icone">🚌</div>
+        <div class="info">
+          <h3>Cidade Universitária</h3>
+          <p>1034</p>
+        </div>
+      </div>
+      <div class="linha-card" onclick="mostrarTrajeto('Formiga / Shop Continente')">
+        <div class="icone">🚌</div>
+        <div class="info">
+          <h3>Formiga / Shop Continente</h3>
+          <p>1032</p>
+        </div>
+      </div>
+    </aside>
+
+    <section class="map-section">
+      <h2>Trajeto: <span id="trajetoNome">Cidade Universitária</span></h2>
+      <div id="map"></div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 Buscreen. Todos os direitos reservados.
+  </footer>
+
+  <script src="linhas.js"></script>
+</body>
+</html>
